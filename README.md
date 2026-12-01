@@ -4,8 +4,6 @@ Privacy-conscious appointment scheduling for a community health clinic. Patients
 
 The browser never talks to MySQL directly. Pages and API scripts in `public/` call PHP in `src/`. `src/db.php` is the only file that opens a PDO connection, using values from `.env`.
 
-**For Cursor agents (and anyone continuing the build):** see the [`docs/`](docs/README.md) folder — start with [`docs/AGENTS.md`](docs/AGENTS.md), then [`docs/ROADMAP.md`](docs/ROADMAP.md) and [`docs/DECISIONS.md`](docs/DECISIONS.md). This README stays focused on how to run the app locally.
-
 ## Layout
 
 ```
