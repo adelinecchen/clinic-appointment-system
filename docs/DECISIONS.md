@@ -7,6 +7,21 @@ Format: **Status** — accepted | superseded | pending stakeholder.
 
 ---
 
+## ADR-016 — Stage D capstone testing
+
+**Status:** accepted
+
+**Context:** Need a repeatable test story and honest limitations before demos / grading.
+
+**Decision:**
+
+- Document scripted M3–M12 + manual patient/admin/auth/SMS-mock walkthrough in [`TESTING.md`](TESTING.md).
+- Document known limitations (no HIPAA claim; mock vs live; no delivery ledger) in [`LIMITATIONS.md`](LIMITATIONS.md).
+- Live SMS pilot only behind an explicit approval gate; default remains mock.
+- Keep automated suites independent of optional demo Admin seed.
+
+---
+
 ## ADR-015 — Stage C deployment preparation
 
 **Status:** accepted

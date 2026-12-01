@@ -46,8 +46,11 @@ Goal: make consent and send safety production-credible **without** a Notificatio
 **Stage A technical checklist is complete.** Stakeholder / legal items below remain open and block real clinic live SMS (do not invent policy):
 
 - [~] Approve consent copy and STOP/START re-opt-in rules
-- [~] Twilio BAA + HIPAA project + A2P 10DLC + From number
+- [~] Twilio BAA + HIPAA project + A2P 10DLC + From number — progress in [`A2P_10DLC.md`](A2P_10DLC.md)
 - [~] Approve what may appear in SMS body (minimize clinical detail)
+- [x] Draft Privacy Policy + Terms pages on booking site (`public/privacy.php`, `public/terms.php`) for A2P URLs after deploy
+- [ ] Deploy booking site HTTPS so Privacy/Terms URLs can be pasted into Twilio
+- [ ] Confirm in-clinic paper consent explicitly covers appointment SMS (or omit PAPER_FORM from campaign)
 
 ---
 
@@ -73,12 +76,14 @@ Goal: polish existing UI against the live backend; no redesign-from-scratch unle
 
 ---
 
-## Next — Stage D: Capstone testing
+## Done — Stage D: Capstone testing
 
-- [ ] Re-run M3–M9 (and new tests) on target environment
-- [ ] Scripted + manual test plan (patient + admin + auth + SMS mock)
-- [ ] Document known limitations (no HIPAA claim; mock vs live SMS)
-- [ ] Live SMS pilot only if explicitly approved (still no real PHI in logs)
+- [x] Re-run M3–M12 on local target (all passed; M7 updated for booked-slot close + seed-free auth)
+- [x] Scripted + manual test plan: [`TESTING.md`](TESTING.md)
+- [x] Known limitations: [`LIMITATIONS.md`](LIMITATIONS.md) (no HIPAA claim; mock vs live SMS)
+- [x] Live SMS pilot gate documented (approval required; mock remains default)
+
+**Engineering roadmap Stages A–D are complete.** Remaining work is stakeholder/legal (consent, Twilio production) and any future host-specific deploy.
 
 ---
 

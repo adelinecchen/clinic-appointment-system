@@ -30,6 +30,7 @@ SMS_LIVE_BREAK_GLASS=false
 - Terminate TLS at the host or reverse proxy. Prefer redirecting HTTP → HTTPS.
 - If PHP sits behind a proxy, forward `X-Forwarded-Proto: https` so non-production Secure detection still works. **When `APP_ENV=production`, session cookies are always `Secure`** (`clinic_admin` cookie via `src/csrf.php`).
 - Set `SMS_WEBHOOK_URL` to the exact public HTTPS URL of `public/api/sms_webhook.php`, and configure the same URL in Twilio Console: **Phone Numbers → Active numbers → [number] → Messaging** (“A message comes in” / status callback).
+- After HTTPS is live, A2P 10DLC can use `{PUBLIC_BASE}/privacy.php` and `{PUBLIC_BASE}/terms.php` (see [`A2P_10DLC.md`](A2P_10DLC.md)). Clinic/legal should review those pages before campaign submit.
 
 ---
 

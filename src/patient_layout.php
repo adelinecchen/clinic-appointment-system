@@ -58,6 +58,15 @@ function patient_page_end(): void
 {
     ?>
     </main>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <p class="footer-note"><?php echo h(patient_text('footer_note')); ?></p>
+            <nav class="footer-links" aria-label="Legal">
+                <a href="privacy.php"><?php echo h(patient_text('privacy_link')); ?></a>
+                <a href="terms.php"><?php echo h(patient_text('terms_link')); ?></a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
     <?php

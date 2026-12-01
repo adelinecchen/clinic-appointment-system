@@ -204,4 +204,4 @@ Inbound STOP/START and delivery status callbacks hit `public/api/sms_webhook.php
 
 A printed `connected` (CLI) or `"database":"connected"` (health check) means PHP reached MariaDB. `unavailable` usually means MySQL is stopped or `.env` does not match the local user. `not_configured` means `.env` is missing `DB_HOST`, `DB_NAME`, or `DB_USER`.
 
-This milestone does not create patient or admin API endpoints, send SMS, or deploy the app. The project is not a HIPAA compliance claim.
+Capstone test plan and limitations: [`docs/TESTING.md`](docs/TESTING.md), [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md). The project is **not** a HIPAA compliance claim. Live SMS stays off until stakeholders approve a pilot.

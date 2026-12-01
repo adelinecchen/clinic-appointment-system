@@ -120,9 +120,8 @@ Authoritative checklist: **[`ROADMAP.md`](ROADMAP.md)**.
 
 At a high level, expected order after this point:
 
-1. **Stage D — Capstone testing** (scripted + manual), still fictional data; live SMS only if stakeholders approve.
-2. **Stakeholder/legal** (consent copy, BAA/HIPAA project/A2P, SMS body policy) — blocks clinic live SMS; Stage A–C engineering done.
-3. Ops reference: [`DEPLOY.md`](DEPLOY.md).
+1. **Stakeholder/legal** (consent copy, BAA/HIPAA project/A2P, SMS body policy) — blocks clinic live SMS; Stages A–D engineering done. A2P interview locks: [`A2P_10DLC.md`](A2P_10DLC.md).
+2. Ops / test references: [`DEPLOY.md`](DEPLOY.md), [`TESTING.md`](TESTING.md), [`LIMITATIONS.md`](LIMITATIONS.md).
 
 ---
 
@@ -143,6 +142,7 @@ At a high level, expected order after this point:
 |---------|------------|
 | PDO / health | `src/db.php`, `public/api/health.php` |
 | Patient book | `src/patient_booking.php`, `public/index.php` |
+| Privacy / Terms (A2P URLs) | `public/privacy.php`, `public/terms.php` |
 | Cancel / reschedule | `src/appointment_queries.php`, `src/patient_status.php` |
 | Admin desk | `src/admin_desk.php`, `public/admin/index.php` |
 | Auth / staff | `src/admin_auth.php`, `public/admin/staff.php` |
